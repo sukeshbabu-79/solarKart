@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "solarKart/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "solarKart/wsgi.py"
+    }
+  ]
+}
