@@ -28,7 +28,7 @@ DEBUG = True
 ALLOWED_HOSTS = ["*"]
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://*.drops.nxtwave.tech",
+    "https://*.vercel.app",
 ]
 
 
